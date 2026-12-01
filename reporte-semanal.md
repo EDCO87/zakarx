@@ -1,5 +1,5 @@
 # Reporte Semanal ZAKARX
-**Generado:** 24 de noviembre de 2026 | **Agente:** CEO Bot
+**Generado:** 1 de diciembre de 2026 | **Agente:** CEO Bot
 
 ---
 

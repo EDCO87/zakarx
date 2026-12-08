@@ -1,5 +1,5 @@
 # Reporte Semanal ZAKARX
-**Generado:** 1 de diciembre de 2026 | **Agente:** CEO Bot
+**Generado:** 8 de diciembre de 2026 | **Agente:** CEO Bot
 
 ---
 
@@ -11,7 +11,7 @@
 - ❌ WhatsApp placeholder sin reemplazar
 
 ### Noticias del mercado esta semana
-- La nueva ola de startups en el país impulsa el software como servicio basado en IA: el segmento suma 610 empresas - Portafolio.co
+- 50 ideas de negocio para 2026 - Infoautonomos
 - La confianza digital será el verdadero diferencial competitivo de las empresas latinoamericanas: Jumio - Latam Fintech Hub
 
 ### Recomendación

@@ -1,4 +1,4 @@
-# Reporte Competidores — 02/12/2026
+# Reporte Competidores — 16/12/2026
 
 ## Precios encontrados
 - **Alegra:** desde $69.900/mes

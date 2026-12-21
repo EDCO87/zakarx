@@ -1,5 +1,5 @@
 # Reporte Semanal ZAKARX
-**Generado:** 15 de diciembre de 2026 | **Agente:** CEO Bot
+**Generado:** 21 de diciembre de 2026 | **Agente:** CEO Bot
 
 ---
 
@@ -11,8 +11,8 @@
 - ❌ WhatsApp placeholder sin reemplazar
 
 ### Noticias del mercado esta semana
-- La nueva ola de startups en el país impulsa el software como servicio basado en IA: el segmento suma 610 empresas - Portafolio.co
-- Zoho facilita la digitalización de las pymes latinoamericanas con aplicaciones gratuitas de gestión empresarial - Prensario TILA
+- El software colombiano alcanza US$1.800 millones en exportaciones y enfrenta brecha de 83.000 talentos - Forbes Colombia
+- Tecnología, datos y soberanía digital: la creciente presencia china en Latinoamérica - Diálogo Américas
 
 ### Recomendación
 Revisar los problemas pendientes y mantener el sitio actualizado.

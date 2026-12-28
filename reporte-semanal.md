@@ -1,5 +1,5 @@
 # Reporte Semanal ZAKARX
-**Generado:** 21 de diciembre de 2026 | **Agente:** CEO Bot
+**Generado:** 28 de diciembre de 2026 | **Agente:** CEO Bot
 
 ---
 
@@ -12,7 +12,7 @@
 
 ### Noticias del mercado esta semana
 - El software colombiano alcanza US$1.800 millones en exportaciones y enfrenta brecha de 83.000 talentos - Forbes Colombia
-- Tecnología, datos y soberanía digital: la creciente presencia china en Latinoamérica - Diálogo Américas
+- Adopción tecnológica y transformación digital: los principales desafíos de las empresas latinoamericanas para 2027 - Connecta B2B
 
 ### Recomendación
 Revisar los problemas pendientes y mantener el sitio actualizado.
